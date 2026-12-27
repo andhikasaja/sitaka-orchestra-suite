@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.DS_Store
+*.bak.*
+sitaka_output/
+ara/
+experiments/
+to_human/
+slides/
+figures/
