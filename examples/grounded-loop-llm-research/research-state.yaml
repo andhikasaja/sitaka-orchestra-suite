@@ -1,0 +1,21 @@
+project: llm-anti-slop-anti-hallucination-framework
+track: Track 1 (Empirical Quantitative Synthesis + Deterministic Slop/Rigor Benchmark)
+started: "2026-12-27"
+status: active
+phase: experiments_protocol_locked
+research_questions:
+  - RQ1: Mechanistic link between LLM decoding/attention/RLHF and hallucination + AI-slop
+  - RQ2: Verified benchmark contrast between grounded vs ungrounded iterative workflows
+  - RQ3: Deterministic measurement of AI-slop & grounding across 3 workflow regimes
+  - RQ4: Unified multi-depth working framework (Quick-Start, Practitioner SOP, Technical Architecture)
+hypotheses:
+  - id: H1
+    slug: h1-corpus-evidence-synthesis
+    statement: Across verified empirical LLM benchmarks, workflows incorporating external or decoupled verification produce consistent positive gains, whereas unverified intrinsic self-correction or underspecified multi-turn loops produce null or negative outcomes.
+    status: protocol_locked
+  - id: H2
+    slug: h2-anti-slop-structural-benchmark
+    statement: Applying structured constraint specification (Regime B) and deterministic anti-slop + citation verification gating (Regime C) monotonically reduces AI-slop marker density (per 1,000 words) and increases sentence-length burstiness and verifiable-claim grounding ratio relative to unconstrained generation (Regime A).
+    status: protocol_locked
+verified_corpus_count: 20
+retractions_detected: 0

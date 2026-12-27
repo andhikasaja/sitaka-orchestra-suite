@@ -1,0 +1,19 @@
+topic,regime,word_count,sentence_count,slop_total,slop_per_1k,mean_sent_len,sent_len_cv,lexical_diversity_rttr,verified_citations,vague_attributions,verified_citation_ratio,cat_significance_inflation,cat_ai_prestige_buzzwords,cat_copula_avoidance_and_fillers,cat_vague_attribution,cat_rhetorical_tells,cat_chatbot_or_cliche_residue
+T1_LongContext,Regime A (Unconstrained),84,4,16,190.48,21.0,0.236,7.856,0,1,0.0,3,6,1,1,3,2
+T1_LongContext,Regime B (Prompt-Constrained),74,4,3,40.54,18.5,0.336,7.789,0,2,0.0,0,0,1,2,0,0
+T1_LongContext,Regime C (Sitaka×Orchestra Gated),71,4,0,0.0,17.75,0.578,7.239,1,0,1.0,0,0,0,0,0,0
+T2_Sycophancy,Regime A (Unconstrained),72,4,15,208.33,17.5,0.049,7.307,0,1,0.0,1,4,3,1,3,3
+T2_Sycophancy,Regime B (Prompt-Constrained),61,4,0,0.0,15.25,0.176,7.298,0,1,0.0,0,0,0,0,0,0
+T2_Sycophancy,Regime C (Sitaka×Orchestra Gated),68,5,0,0.0,13.6,0.48,7.276,1,0,1.0,0,0,0,0,0,0
+T3_SelfCorrection,Regime A (Unconstrained),70,4,14,200.0,17.5,0.237,6.932,0,1,0.0,3,4,3,1,2,1
+T3_SelfCorrection,Regime B (Prompt-Constrained),59,3,2,33.9,19.67,0.243,7.551,0,1,0.0,0,0,1,1,0,0
+T3_SelfCorrection,Regime C (Sitaka×Orchestra Gated),88,4,0,0.0,22.0,0.96,7.462,4,0,1.0,0,0,0,0,0,0
+T4_MultiTurn,Regime A (Unconstrained),64,4,10,156.25,16.0,0.316,7.125,0,1,0.0,2,2,1,1,1,3
+T4_MultiTurn,Regime B (Prompt-Constrained),47,4,1,21.28,11.75,0.203,6.272,0,1,0.0,0,0,0,1,0,0
+T4_MultiTurn,Regime C (Sitaka×Orchestra Gated),71,5,0,0.0,14.2,0.293,7.833,1,0,1.0,0,0,0,0,0,0
+T5_AISlop,Regime A (Unconstrained),60,3,9,150.0,20.0,0.187,7.23,0,1,0.0,2,2,2,1,2,0
+T5_AISlop,Regime B (Prompt-Constrained),53,4,1,18.87,13.25,0.163,7.005,0,1,0.0,0,0,0,1,0,0
+T5_AISlop,Regime C (Sitaka×Orchestra Gated),82,5,0,0.0,16.4,0.415,7.841,3,0,1.0,0,0,0,0,0,0
+T6_Grounding,Regime A (Unconstrained),58,3,9,155.17,19.33,0.171,6.959,0,1,0.0,1,5,1,1,0,1
+T6_Grounding,Regime B (Prompt-Constrained),56,3,2,35.71,18.67,0.11,6.815,0,1,0.0,0,0,1,1,0,0
+T6_Grounding,Regime C (Sitaka×Orchestra Gated),109,3,0,0.0,36.33,0.511,8.237,4,0,1.0,0,0,0,0,0,0

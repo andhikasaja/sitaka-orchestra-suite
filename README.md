@@ -45,5 +45,12 @@ Gunakan [`install-bridge.sh`](install-bridge.sh) (mendukung `--dry-run` dan back
 ### 3. Pasang `AGENTS.md` ke Folder Proyek Riset Anda
 Salin [`AGENTS.md`](AGENTS.md) ke root folder proyek riset Anda agar agent otomatis memakai struktur direktori terpadu (`./sitaka_output/`, `./experiments/`, `./data/`, `./figures/`, `./ara/`, `./slides/`) dan mematuhi seluruh kontrak kualitas.
 
+## Worked End-to-End Showcase (`examples/grounded-loop-llm-research/`)
+Lihat contoh hasil lengkap pipeline **Sitaka × Orchestra** pada riset *"From Next-Token Fluency to Verified Reliability (GROUNDED-LOOP Framework)"* di [`examples/grounded-loop-llm-research/`](examples/grounded-loop-llm-research/):
+- 20 studi primer terverifikasi live (0 retraksi) + 6-Section Master Report & 3-Axis Gap Map
+- 2 eksperimen Track 1 ter-preregistrasi (`H1` & `H2`) + 4 grafik 300 DPI + auditor anti-slop deterministik (`src/slop_auditor.py`)
+- Artefak ARA (`ara/`) + review epistemik 6 dimensi (`4.67 / 5.00`)
+- 3 naskah (IMRaD Paper, Practitioner & Technical Playbook, Quick-Start Guide) dalam Markdown & `.docx` lolos strict gate (`diff = 0`) + deck presentasi 15 slide (`.pptx` & Beamer `.tex`).
+
 ## Lisensi & Atribusi
 Lihat [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md). Kedua proyek sumber berlisensi **MIT**.

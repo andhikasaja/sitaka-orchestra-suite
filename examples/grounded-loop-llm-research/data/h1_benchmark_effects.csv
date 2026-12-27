@@ -1,0 +1,15 @@
+study,category,metric_type,effect_value,unit,identifier,verified_quote
+"Laban et al. (2025)
+[Multi-Turn Underspecified]",Ungrounded / Conversational Drift,"Avg. performance delta (6 tasks, 200k+ convs)",-39.0,% drop,arXiv:2505.06120 [PREPRINT],average drop of 39% across six generation tasks
+"Yao et al. (2022)
+[ReAct — WebShop]",External Tool / Env Grounding,Absolute success rate gain vs. IL/RL,10.0,+pp,arXiv:2210.03629 [PREPRINT],absolute success rate of 34% and 10% respectively
+"Shinn et al. (2023)
+[Reflexion — HumanEval]",External Tool / Env Grounding,Pass@1 gain (80% -> 91% GPT-4),11.0,+pp,10.52202/075280-0377,91% pass@1 accuracy ... surpassing GPT-4 that achieves 80%
+"Madaan et al. (2023)
+[Self-Refine — 7 Tasks]",Structured Rubric Feedback,Avg. absolute improvement (7 tasks),20.0,+% abs,10.52202/075280-2019,improving by ~20% absolute on average in task performance
+"Antoniades et al. (2025)
+[SWE-Search — SWE-bench]",Search + Hybrid Value Feedback,Relative gain across 5 models vs. linear,23.0,+% rel,10.48550/arxiv.2410.20285,23% relative improvement in performance across five models
+"Yao et al. (2022)
+[ReAct — ALFWorld]",External Tool / Env Grounding,Absolute success rate gain vs. IL/RL,34.0,+pp,arXiv:2210.03629 [PREPRINT],absolute success rate of 34% and 10% respectively
+"Yao et al. (2023)
+[Tree of Thoughts — Game of 24]",Search + Backtracking,Success rate gain (4% CoT -> 74% ToT),70.0,+pp,arXiv:2305.10601 [PREPRINT],CoT only solved 4% ... our method achieved a success rate of 74%

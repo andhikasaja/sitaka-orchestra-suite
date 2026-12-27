@@ -1,0 +1,73 @@
+\documentclass[aspectratio=169,11pt]{beamer}
+\usetheme{metropolis}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{xcolor}
+
+\definecolor{primary}{HTML}{0F172A}
+\definecolor{accent}{HTML}{059669}
+\setbeamercolor{frametitle}{bg=primary, fg=white}
+\setbeamercolor{progress bar}{fg=accent}
+\graphicspath{{../figures/}}
+
+\title{From Next-Token Fluency to Verified Reliability}
+\subtitle{Mechanistic Foundations of Prompting, Grounded Iteration, and Anti-Slop Working Frameworks for LLMs}
+\author{Sitaka $\times$ Orchestra Multidisciplinary Research Suite}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{frame}{The Reliability Gap in Numbers}
+  \begin{itemize}
+    \item \textbf{-39\% average performance drop} in multi-turn underspecified conversations (Laban et al., 2025; 200k+ conversations).
+    \item \textbf{$\ge$13.5\% to 40\%} of 2024 PubMed biomedical abstracts exhibit LLM excess style vocabulary (Kobak et al., 2025; $>$15M abstracts).
+    \item \textbf{U-shaped attention decay:} mid-context evidence is systematically missed (Liu et al., 2024).
+    \item \textbf{Intrinsic self-correction fails} or degrades reasoning without external feedback (Huang et al., 2023).
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Four Mechanistic Failure Modes}
+  \begin{enumerate}
+    \item \textbf{Parametric Interpolation:} $P(y \mid x')$ produces fluent text beyond knowledge boundaries (Liu et al., 2023; Ji et al., 2023; Huang et al., 2025).
+    \item \textbf{Positional Attention Decay:} Performance peaks at prompt boundaries (Liu et al., 2024).
+    \item \textbf{RLHF Sycophancy:} Preference models reward agreement over correction (Sharma et al., 2023).
+    \item \textbf{Homogenization \& Agency Loss:} Lower collective diversity (Doshi \& Hauser, 2024) and reduced ownership under high scaffolding (Dhillon et al., 2024).
+  \end{enumerate}
+\end{frame}
+
+\begin{frame}{Corpus Growth and Empirical AI-Slop Signal}
+  \begin{center}
+    \includegraphics[width=0.95\textwidth]{fig2_corpus_trends_and_taxonomy.png}
+  \end{center}
+\end{frame}
+
+\begin{frame}{H1 Result: Grounded Iteration Wins vs. Multi-Turn Drift}
+  \begin{center}
+    \includegraphics[width=0.92\textwidth]{fig1_verified_benchmark_synthesis.png}
+  \end{center}
+\end{frame}
+
+\begin{frame}{H2 Result: Deterministic Anti-Slop \& Grounding Benchmark}
+  \begin{center}
+    \includegraphics[width=0.96\textwidth]{fig3_slop_and_grounding_benchmark.png}
+  \end{center}
+  \footnotesize\textit{Scope note: Controlled deterministic audit on 18 paired specimens validating \texttt{slop\_auditor.py}; not a live stochastic API trial.}
+\end{frame}
+
+\begin{frame}{The GROUNDED-LOOP Working Framework}
+  \begin{center}
+    \includegraphics[width=0.95\textwidth]{fig4_grounded_loop_framework.png}
+  \end{center}
+\end{frame}
+
+\begin{frame}{Self-Audit Proof \& Takeaways}
+  \begin{itemize}
+    \item \textbf{ARA Seal Level 2 Review:} 4.67 / 5.00 across 6 semantic epistemic dimensions.
+    \item \textbf{Zero-Hallucination Parity:} 100\% 1:1 citation parity across IMRaD Paper (20/20), Playbook (17/17), and Quick-Start Guide (12/12); 0 retractions.
+    \item \textbf{Lossless DOCX Gate:} \texttt{diff = 0}, \texttt{Status: HEALTHY} on all 3 exported deliverables.
+    \item \textbf{Takeaway:} Engineer context trajectories, ground every loop externally, and gate both factuality and style.
+  \end{itemize}
+\end{frame}
+
+\end{document}

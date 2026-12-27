@@ -1,0 +1,16 @@
+{
+  "hypothesis": "H1",
+  "verdict": "CONFIRMED (Confirmatory)",
+  "unique_harvested_papers": 152,
+  "verified_primary_anchors": 20,
+  "benchmark_count": 7,
+  "positive_grounded_studies": 6,
+  "negative_ungrounded_studies": 1,
+  "corpus_post_2022_share_pct": 90.8,
+  "facet_counts_2018_2026": {
+    "F1": 35,
+    "F2": 37,
+    "F3": 48,
+    "F4": 33
+  }
+}

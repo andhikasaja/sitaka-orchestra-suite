@@ -1,0 +1,30 @@
+{
+  "hypothesis": "H2",
+  "classification": "CONFIRMATORY (Deterministic Specimen Benchmark)",
+  "n_topics": 6,
+  "n_specimens": 18,
+  "regime_means": {
+    "Regime A (Unconstrained)": {
+      "slop_per_1k": 176.71,
+      "sent_len_cv": 0.199,
+      "lexical_diversity_rttr": 7.235,
+      "verified_citation_ratio": 0.0
+    },
+    "Regime B (Prompt-Constrained)": {
+      "slop_per_1k": 25.05,
+      "sent_len_cv": 0.205,
+      "lexical_diversity_rttr": 7.122,
+      "verified_citation_ratio": 0.0
+    },
+    "Regime C (Sitaka\u00d7Orchestra Gated)": {
+      "slop_per_1k": 0.0,
+      "sent_len_cv": 0.539,
+      "lexical_diversity_rttr": 7.648,
+      "verified_citation_ratio": 1.0
+    }
+  },
+  "slop_reduction_A_to_C_pct": 100.0,
+  "prediction_slop_monotonic": true,
+  "prediction_cv_increase": true,
+  "prediction_grounding_100pct": true
+}

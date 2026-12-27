@@ -1,0 +1,123 @@
+{
+  "2026-12-27_imrad_paper_grounded_loop.md": {
+    "slop_metrics": {
+      "word_count": 3486,
+      "sentence_count": 174,
+      "slop_total": 4,
+      "slop_per_1k": 1.15,
+      "category_counts": {
+        "significance_inflation": 0,
+        "ai_prestige_buzzwords": 1,
+        "copula_avoidance_and_fillers": 0,
+        "vague_attribution": 1,
+        "rhetorical_tells": 2,
+        "chatbot_or_cliche_residue": 0
+      },
+      "mean_sent_len": 19.82,
+      "sent_len_cv": 0.661,
+      "lexical_diversity_rttr": 23.847,
+      "verified_citations": 37,
+      "vague_attributions": 1,
+      "verified_citation_ratio": 0.974
+    },
+    "ref_count": 20,
+    "unused_refs_in_body": [
+      "Antoniades (2025)",
+      "Dhillon (2024)",
+      "Dhuliawala (2024)",
+      "Huang (2023)",
+      "Huang (2025)",
+      "Ji (2023)",
+      "Kobak (2025)",
+      "Laban (2025)",
+      "Lewis (2020)",
+      "Liu (2024)",
+      "Liu (2023)",
+      "Madaan (2023)",
+      "Sahoo (2024)",
+      "Schulhoff (2024)",
+      "Sharma (2023)",
+      "Shinn (2023)",
+      "Wei (2022)",
+      "Yao (2023)",
+      "Yao (2022)"
+    ]
+  },
+  "2026-12-27_practitioner_technical_playbook.md": {
+    "slop_metrics": {
+      "word_count": 1468,
+      "sentence_count": 108,
+      "slop_total": 2,
+      "slop_per_1k": 1.36,
+      "category_counts": {
+        "significance_inflation": 0,
+        "ai_prestige_buzzwords": 2,
+        "copula_avoidance_and_fillers": 0,
+        "vague_attribution": 0,
+        "rhetorical_tells": 0,
+        "chatbot_or_cliche_residue": 0
+      },
+      "mean_sent_len": 13.28,
+      "sent_len_cv": 0.615,
+      "lexical_diversity_rttr": 19.966,
+      "verified_citations": 11,
+      "vague_attributions": 0,
+      "verified_citation_ratio": 1.0
+    },
+    "ref_count": 17,
+    "unused_refs_in_body": [
+      "Antoniades (2025)",
+      "Dhillon (2024)",
+      "Dhuliawala (2024)",
+      "Huang (2023)",
+      "Huang (2025)",
+      "Ji (2023)",
+      "Kobak (2025)",
+      "Laban (2025)",
+      "Lewis (2020)",
+      "Liu (2024)",
+      "Liu (2023)",
+      "Madaan (2023)",
+      "Sharma (2023)",
+      "Shinn (2023)",
+      "Yao (2023)",
+      "Yao (2022)"
+    ]
+  },
+  "2026-12-27_quickstart_guide_anti_slop.md": {
+    "slop_metrics": {
+      "word_count": 1027,
+      "sentence_count": 74,
+      "slop_total": 12,
+      "slop_per_1k": 11.68,
+      "category_counts": {
+        "significance_inflation": 4,
+        "ai_prestige_buzzwords": 5,
+        "copula_avoidance_and_fillers": 1,
+        "vague_attribution": 2,
+        "rhetorical_tells": 0,
+        "chatbot_or_cliche_residue": 0
+      },
+      "mean_sent_len": 13.47,
+      "sent_len_cv": 0.703,
+      "lexical_diversity_rttr": 17.194,
+      "verified_citations": 14,
+      "vague_attributions": 2,
+      "verified_citation_ratio": 0.875
+    },
+    "ref_count": 12,
+    "unused_refs_in_body": [
+      "Dhillon (2024)",
+      "Dhuliawala (2024)",
+      "Huang (2023)",
+      "Huang (2025)",
+      "Kobak (2025)",
+      "Laban (2025)",
+      "Liu (2024)",
+      "Liu (2023)",
+      "Madaan (2023)",
+      "Sharma (2023)",
+      "Shinn (2023)"
+    ]
+  }
+}

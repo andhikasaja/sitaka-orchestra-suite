@@ -1,0 +1,59 @@
+tree:
+  - id: N01
+    type: question
+    title: "How do LLM mechanisms inform prompting, iteration, and anti-slop/anti-hallucination working frameworks?"
+    provenance: user
+    timestamp: "2026-12-27T05:02"
+    description: >
+      User requested multidisciplinary research and multi-depth deliverables (IMRaD paper, practitioner/technical
+      playbook, quick-start guide, and Track 1 empirical benchmark + ARA review) in Academic/Technical English.
+    children:
+      - id: N02
+        type: decision
+        title: "Lock 4 research facets (D14+D08) and execute live Sitaka multi-database harvest"
+        provenance: user-revised
+        timestamp: "2026-12-27T05:05"
+        choice: "Execute all 3 deliverable types and all 3 audience depths in Academic/Technical English."
+        children:
+          - id: N03
+            type: experiment
+            title: "Live 12-query faceted harvest across OpenAlex, Crossref, arXiv, Semantic Scholar, DOAJ, OpenCitations"
+            provenance: ai-executed
+            timestamp: "2026-12-27T05:09"
+            result: "159 raw hits -> 152 unique records -> 34 registry cards audited -> 20 verified zero-retraction primary studies."
+            evidence: ["data/harvested_corpus.json", "data/curated_verified_set.json"]
+            children:
+              - id: N04
+                type: dead_end
+                title: "Rejected invalid DOI 10.1126/sciadv.adq1814 and off-topic arXiv:2310.03051"
+                provenance: ai-executed
+                timestamp: "2026-12-27T05:09"
+                reason: "Live registry verification caught wrong candidate DOI (replaced with real 10.1126/sciadv.adt3813 for Kobak et al., 2025) and wrong arXiv ID (Theory-of-Mind paper)."
+              - id: N05
+                type: decision
+                title: "Pre-register H1 & H2 protocols via Git commit fef8b82 prior to execution"
+                provenance: ai-executed
+                timestamp: "2026-12-27T05:12"
+                choice: "Enforced strict protocol-before-results temporal separation and transparent scope boundary on H2."
+                children:
+                  - id: N06
+                    type: experiment
+                    title: "Experiment H1: Verbatim verified benchmark synthesis & bibliometric analysis"
+                    provenance: ai-executed
+                    timestamp: "2026-12-27T05:13"
+                    result: "CONFIRMATORY: 6/6 grounded/decoupled benchmarks positive (+10 pp to +70 pp) vs -39% multi-turn drift; 90.8% of corpus post-2022."
+                    evidence: [C03, C04, "data/h1_benchmark_effects.csv", "figures/fig1_verified_benchmark_synthesis.png"]
+                  - id: N07
+                    type: dead_end
+                    title: "Initial H2 citation regex missed narrative APA citations (0.333 false negative)"
+                    provenance: ai-executed
+                    timestamp: "2026-12-27T05:14"
+                    reason: "Sanity check caught that PAREN_CITE_RE ignored narrative citations like 'Liu et al. (2024)'. Added NARRATIVE_CITE_RE and re-ran."
+                    children:
+                      - id: N08
+                        type: experiment
+                        title: "Experiment H2 (Fixed Instrument): Deterministic AI-slop & grounding benchmark (n=18)"
+                        provenance: ai-executed
+                        timestamp: "2026-12-27T05:14"
+                        result: "CONFIRMATORY: Slop/1k words 176.71 -> 25.05 -> 0.00 (-100%); sentence CV 0.199 -> 0.539; verified citation ratio 0% -> 100%."
+                        evidence: [C06, "data/h2_slop_benchmark_results.csv", "figures/fig3_slop_and_grounding_benchmark.png"]
